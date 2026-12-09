@@ -1,0 +1,80 @@
+
+.contact {
+    padding: 80px 8%;
+    background-color: #090909;
+    color: white;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-heading h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.contact-heading h2 span {
+    color: #D4AF72;
+}
+
+.contact-heading p {
+    color: #A5A5A5;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+}
+
+.contact-info {
+    width: 100%;
+    max-width: 600px;
+    padding: 35px;
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-radius: 8px;
+}
+
+.contact-info h3 {
+    color: #D4AF72;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: #A5A5A5;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.contact-info a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.contact-info a svg {
+    color: #D4AF72;
+    font-size: 22px;
+}
+
+.contact-info a:hover {
+    color: #D4AF72;
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .contact-info {
+        padding: 22px;
+    }
+
+    .contact-heading h2 {
+        font-size: 30px;
+    }
+}

@@ -6,7 +6,9 @@ import {
     FaHtml5,
     FaCss3Alt,
     FaJs,
-    FaReact
+    FaReact,
+    FaServer,
+    FaTools
 } from "react-icons/fa";
 
 function Skills() {
@@ -27,7 +29,7 @@ function Skills() {
 
                 <div className="skill-card">
                     <FaDatabase />
-                    <h3>SQL</h3>
+                    <h3>MySQL</h3>
                 </div>
 
                 <div className="skill-card">
@@ -46,8 +48,23 @@ function Skills() {
                 </div>
 
                 <div className="skill-card">
+                    <FaServer />
+                    <h3>Django REST Framework</h3>
+                </div>
+
+                <div className="skill-card">
                     <FaReact />
-                    <h3>React</h3>
+                    <h3>React.js</h3>
+                </div>
+
+                <div className="skill-card">
+                    <FaDatabase />
+                    <h3>PostgreSQL</h3>
+                </div>
+
+                <div className="skill-card">
+                    <FaTools />
+                    <h3>Postman</h3>
                 </div>
 
             </div>

@@ -1,0 +1,110 @@
+
+.experience {
+    padding: 80px 8%;
+    background-color: #090909;
+    color: white;
+}
+
+/* Section Heading */
+.experience-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.experience-heading h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.experience-heading h2 span {
+    color: #D4AF72;
+}
+
+.experience-heading p {
+    color: #A5A5A5;
+}
+
+/* Experience Cards */
+.experience-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.experience-card {
+    background-color: #1c1c1c;
+    padding: 30px;
+    border-left: 3px solid #D4AF72;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    border-color: #D4AF72;
+}
+
+/* Date and Status */
+.experience-date {
+    color: #D4AF72;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.status {
+    display: inline-block;
+    margin-left: 12px;
+    padding: 5px 10px;
+    background-color: #292929;
+    color: #D4AF72;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* Job Details */
+.experience-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.experience-card h4 {
+    color: #D4AF72;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.experience-card p {
+    color: #A5A5A5;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Technology Tags */
+.experience-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.experience-tech span {
+    background-color: #292929;
+    color: #D4AF72;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .experience-container {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-heading h2 {
+        font-size: 30px;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+}
